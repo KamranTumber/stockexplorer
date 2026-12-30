@@ -15,13 +15,17 @@
 I wrote this before downloading any data.
 
 | Rank | Company | Sector/Type of buisness | Why
-| --- | --- | --- |
+<br>
 | 1 (riskiest) | Palantir  | PLTR  | Software | Because Palantir was new at the time and not many people knew about it
+<br>
 | 2 | Walmart  | WMT | Supermarket | It's a supermarket where a family feud can turn into a crash
+<br>
 | 3 | Tesla | TSLA | Cars | Strong in 2026, but was on the rise in 2021 with a LOT of haters
+<br>
 | 4 | JPMorgan | JPM | Bank | Strong earnings and returns every year but have had their bad times 
-| 5 (safest) | Apple | AAPL | Tech | One of the most valuble companies in the market. consistent and innovative, what could have gone wrong after that insane product lineup
-
+<br>
+| 5 (safest) | Apple | AAPL | Tech | One of the most valuble companies in the market. consistent and innovative, what could have gone wrong after that futuristic product lineup 
+<br>
 ## How I measure risk
 
 1. Download 5 years of daily closing prices with `yfinance`.
