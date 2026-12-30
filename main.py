@@ -28,5 +28,5 @@ plt.xlabel('Stocks')  # Label the x-axis
 plt.ylabel('Risk (Standard Deviation) (%)')  # Label the y-axis
 plt.xticks(rotation=45)  # Rotate x-axis labels for better readability
 plt.tight_layout()  # Adjust the layout to prevent overlap
-plt.show()  # Display the bar chart
 plt.savefig("risk_chart.png")
+plt.show()
