@@ -37,7 +37,7 @@ Palantir (PLTR) was the riskiest, with the biggest swings and having a risk of 4
 
 Partly. I got two right:
 
-- **Palantir (PLTR):** I predicted it would be the riskiest, and it was.
+- **Palantir (PLTR):** I predicted it would be the riskiest, and it was. I guessed this from the fact that if I walked in New York and asked someone in 2021 "What is Palantir?" they wouldn't know
 - **JPMorgan (JPM):** I put it in 4th, which is where it finished. I expected that from one of the biggest banks in the world.
 
 The one that shocked me the most was one that I rarely even check: Walmart (WMT). I ranked it 2nd riskiest because I thought it would have a really bad outcome here, but it was the safest of all 5.
