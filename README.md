@@ -29,11 +29,18 @@ I wrote this before downloading any data.
 
 ## Results
 
-_Not done yet._
+![Bar chart of risk for each company](risk_chart.png)
+
+Palantir (PLTR) had the highest return by far, but it was also the riskiest, with the biggest swings. JPMorgan (JPM) came 4th, and Walmart (WMT) took the crown for the safest. With Apple (AAPL) and Tesla (TSLA) staying in the midtable.
 
 ## Was I right?
 
-_Not done yet._
+Partly. I got two right:
+
+- **Palantir (PLTR):** I predicted it would be the riskiest, and it was.
+- **JPMorgan (JPM):** I put it in 4th, which is where it finished. I expected that from one of the biggest banks in the world.
+
+The one that shocked me the most was one that I rarely even check: Walmart (WMT). I ranked it 2nd riskiest because I thought it would have a really bad outcome here, but it was the safest of all 5.
 
 ## How to run it
 

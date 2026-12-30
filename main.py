@@ -1,6 +1,7 @@
 import yfinance as yf
+import matplotlib.pyplot as plt
 
-# My 5 tickers of choice for this project are Apple, Walmart, JPMorgan Chase, Palantir, and Tesla. I chose these companies because they are well-known and have a significant impact on the stock market. Additionally, they represent different sectors of the economy, which allows for a more diverse analysis of stock performance over time.
+# My 5 tickers of choice for this project are AAPL, WMT, JPM, PLTR, and TSLA. I chose these companies because they are well-known and have a significant impact on the stock market. Additionally, they represent different sectors of the economy, which allows for a more diverse analysis of stock performance over time.
 tickers = ["AAPL", "WMT", "JPM", "PLTR", "TSLA"]
 data = yf.download(tickers, period="5y")
 
@@ -19,3 +20,13 @@ print(returns.head())
 
 risk = returns.std().sort_values(ascending=False)  # Calculate the standard deviation of daily returns to assess risk 
 print(risk)
+
+# Create a bar chart to visualize the risk associated with each stock
+plt.bar(risk.index, risk.values)  
+plt.title('Risk (Standard Deviation of Daily Returns) of Selected Stocks')  # Add a title to the chart
+plt.xlabel('Stocks')  # Label the x-axis
+plt.ylabel('Risk (Standard Deviation) (%)')  # Label the y-axis
+plt.xticks(rotation=45)  # Rotate x-axis labels for better readability
+plt.tight_layout()  # Adjust the layout to prevent overlap
+plt.show()  # Display the bar chart
+plt.savefig("risk_chart.png")
